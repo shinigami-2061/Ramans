@@ -1,0 +1,18 @@
+{
+  "expenses": [
+    {
+      "_id": "e1081292-9a34-4561-9af4-e53bf191bd68",
+      "amount": 15.75,
+      "description": "E2E test expense",
+      "category": "Test",
+      "date": "2026-05-21"
+    },
+    {
+      "_id": "cc0298fe-87ab-406b-8552-a60e72570928",
+      "amount": 144,
+      "description": "rent",
+      "category": "Other",
+      "date": "2026-05-09"
+    }
+  ]
+}
